@@ -1,3 +1,15 @@
+Hi, I'm Drishti Sharma.
+
+I'm working on Type Ia supernova cosmology, focusing on how observational systematics affect dark energy constraints.
+
+My work involves:
+- MCMC methods
+- Supernova datasets (Pantheon+, DES)
+- Dark energy parametrizations (CPL, general models)
+
+I'm particularly interested in LSST and next-generation survey cosmology.
+
+
 # Supernova Cosmology – Systematics and Dark Energy Models  
 
 **Analysis pipeline and datasets for studying systematic effects in supernova cosmology, comparing CPL, Generalized Scale Factor, JBP, and LOG parametrizations.**
