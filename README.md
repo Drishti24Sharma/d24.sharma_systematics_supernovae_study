@@ -1,20 +1,21 @@
 Hi, I'm Drishti Sharma.
 
-I'm working on Type Ia supernova cosmology, focusing on how observational systematics affect dark energy constraints.
+I'm worked on Type Ia supernova cosmology, focusing on how supernovae astrophysical and observational systematics affect dark energy constraints or cosmological inference. This was my master's thesis project which I extended after graduation to a publication. And this work has been published as Phys. Rev. D 114, 063544 – Published 28 September, 2026 under DOI: https://doi.org/10.1103/3dt9-qqnd .
+
 
 My work involves:
-- MCMC methods
-- Supernova datasets (Pantheon+, DES)
-- Dark energy parametrizations (CPL, general models)
+- modification and extension of pre- existing codes to incorporate systematic effects
+- MCMC methods and bayesian statistics
+- Supernova datasets (Pantheon+, DES- Dovekie)
+- Dark energy parametrizations (CPL, GEN, JBP, LOG models)
 
-I'm particularly interested in LSST and next-generation survey cosmology.
-
+I'm particularly interested in LSST and next-generation survey cosmology. And looking into how large pool of supernovae observations would help in constraining dark energy and controlling systematics.
 
 # Supernova Cosmology – Systematics and Dark Energy Models  
 
 **Analysis pipeline and datasets for studying systematic effects in supernova cosmology, comparing CPL, Generalized Scale Factor, JBP, and LOG parametrizations.**
 
-This repository contains the complete set of Python scripts, datasets, and resulting plots used to investigate the impact of various systematic effects on dark energy constraints from Type Ia supernovae. The analysis compares:  
+This repository contains the complete set of Python scripts (old and modified one), datasets used, and resulting plots used to investigate the impact of various systematic effects on dark energy constraints from Type Ia supernovae. The analysis compares:  
 
 - **Chevallier–Polarski–Linder (CPL) parametrization**  
 - **Generalized Scale Factor (Sinh) model**, including the transformation of \((A, B)\) parameters into \((w_0, w_a)\)  
