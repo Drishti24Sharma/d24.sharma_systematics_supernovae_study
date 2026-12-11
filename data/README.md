@@ -7,7 +7,7 @@ as a downloadable archive.
 https://github.com/Drishti24Sharma/d24.sharma_systematics_supernovae_study/releases/tag/used-data
 The archive includes:
 
-- Pantheon+SH0ES
+- Pantheon+
 - DES-SN5YR
 - DES-Dovekie
 - DESI BAO 2024
@@ -20,7 +20,7 @@ into this `data/` directory.
 
 | Dataset | Contents |
 |---|---|
-| Pantheon+SH0ES | Supernova data and covariance |
+| Pantheon+ | Supernova data and covariance |
 | DES-SN5YR | Hubble diagram and metadata |
 | DES-Dovekie | Hubble diagram and metadata |
 | DESI 2024 | BAO measurements and covariance |
